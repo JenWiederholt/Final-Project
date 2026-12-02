@@ -629,7 +629,7 @@ Steps
   font-weight: 600;
   line-height: 1;
 }
-.step__description {
+.steps__description {
   display: flex;
   flex-direction: column;
   margin-left: 24px;
@@ -675,7 +675,7 @@ Values
   margin-top: 16px;
   margin-bottom: 32px;
 }
-#value .btn {
+#values .btn {
   margin-top: 48px;
 }
 .values__description, .values__img {
